@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I’m a 2nd-year computer science student<br><br>I build web and app projects with a focus on clean UI/UX and solid fundamentals. I mostly work with TypeScript and Java.### Focus areas<br>- Web development and app development<br>- Backend fundamentals (REST APIs, data flow, integration)<br>- UI/UX and product-focused user experience<br><br>Tech<br>- Languages: TypeScript, Java <br>- Backend: Spring Boot, REST APIs<br>- Frontend: TypeScript-based web development<br><br>Currently learning<br>- C++ and rust
+Hi, I’m a 3rd-year computer science student<br><br>I build web and app projects with a focus on clean UI/UX and solid fundamentals. I mostly work with TypeScript and Java.### Focus areas<br>- Web development and app development<br>- Backend fundamentals (REST APIs, data flow, integration)<br>- UI/UX and product-focused user experience<br><br>Tech<br>- Languages: TypeScript, Java <br>- Backend: Spring Boot, REST APIs<br>- Frontend: TypeScript-based web development<br><br>Currently learning<br>- C++ and rust
 
 
 ## 🌐 Socials:
